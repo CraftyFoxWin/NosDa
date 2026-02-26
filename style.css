@@ -1,0 +1,226 @@
+:root{
+  --primary:#0a3d62;
+  --accent:#1e90ff;
+  --occupied:#2ecc71;
+  --empty:#e74c3c;
+  --bg:#f4f7fa;
+}
+
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:#222;
+}
+
+header{
+  background:var(--primary);
+  color:white;
+  padding:18px;
+  font-weight:600;
+  font-size:1.1rem;
+  text-align:center;
+}
+
+.mainContainer{
+  display:flex;
+  justify-content:center;
+  width:100%;
+}
+
+.mainPageSection{
+  max-width:430px;
+  width:100%;
+  margin:20px 16px;
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+.bedCard{
+  display:flex;
+  flex-direction:column;
+  width:100%;
+}
+
+.bedBox{
+  display:flex;
+  flex-direction:row;
+  border-radius:18px 18px 0 0;
+  border:3px solid var(--accent);
+  border-bottom:none;
+  background:white;
+  transition:.3s ease;
+  box-shadow:0 8px 20px rgba(0,0,0,.08);
+  overflow:hidden;
+}
+
+.bedBox.empty{
+  border-color:var(--empty);
+  background:#fdecea;
+}
+
+.bedBox.occupied{
+  border-color:var(--occupied);
+  background:#ecfdf3;
+}
+
+.bedInfo{
+  flex:2;
+  padding:20px;
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+  justify-content:center;
+}
+
+.nameBox{
+  border:2px solid var(--accent);
+  border-radius:10px;
+  padding:8px;
+  background:var(--bg);
+}
+
+.bedName{
+  width:100%;
+  border:none;
+  outline:none;
+  font-size:1rem;
+  text-align:center;
+  background:transparent;
+}
+
+.bedStatus{
+  font-size:2rem;
+  font-weight:700;
+}
+
+.systemStatus,
+.timestamp{
+  font-size:.8rem;
+  opacity:.7;
+}
+
+.profileBox{
+  flex:1;
+  position:relative;
+  min-height:180px;
+}
+
+.profileBox img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.editBtn{
+  position:absolute;
+  top:10px;
+  right:10px;
+  background:white;
+  border:none;
+  border-radius:50%;
+  padding:6px 8px;
+  cursor:pointer;
+  box-shadow:0 2px 6px rgba(0,0,0,.2);
+}
+
+.bedActions{
+  display:flex;
+  flex-direction:column;
+  width:100%;
+}
+
+.bedActions button{
+  width:100%;
+  padding:14px;
+  border:none;
+  border-top:1px solid #fff;
+  border-radius:0 0 18px 18px;
+  background:var(--accent);
+  color:white;
+  font-weight:600;
+  font-size:1rem;
+  cursor:pointer;
+  transition:.2s;
+}
+
+.bedActions button:first-child{
+  border-radius:0;
+}
+
+.bedActions button:active{
+  transform:scale(.97);
+}
+
+main{
+  max-width:430px;
+  width:100%;
+  margin:20px auto;
+  padding:0 16px;
+}
+
+section{
+  padding:20px 0;
+}
+
+.hidden{
+  display:none !important;
+}
+
+/* SETUP SCREEN */
+
+.setupScreen{
+  position:fixed;
+  inset:0;
+  background:var(--bg);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  z-index:999;
+}
+
+.setupCard{
+  background:white;
+  padding:30px;
+  border-radius:16px;
+  box-shadow:0 10px 30px rgba(0,0,0,.1);
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+  width:90%;
+  max-width:350px;
+}
+
+.setupTitle{
+  margin:0;
+  text-align:center;
+  color:var(--primary);
+}
+
+.setupCard h2{
+  text-align:center;
+  margin:0;
+}
+
+.setupCard input{
+  padding:10px;
+  font-size:1rem;
+  border:1px solid #ddd;
+  border-radius:8px;
+}
+
+.setupCard button{
+  padding:12px;
+  background:var(--accent);
+  color:white;
+  border:none;
+  border-radius:8px;
+  font-weight:600;
+  cursor:pointer;
+  transition:.2s;
+}
+
+.setupCard button:active{
+  transform:scale(.97);
+}

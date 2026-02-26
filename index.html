@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nos Da – Secure Sleep</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0a3d62">
+</head>
+
+<body>
+
+<header>Nos Da – Secure Sleep</header>
+
+<!-- ACCOUNT SETUP SCREEN -->
+<div id="setupScreen" class="setupScreen hidden">
+  <div class="setupCard">
+    <h1 class="setupTitle">Nos Da – Secure Sleep</h1>
+    <h2>Create Account</h2>
+
+    <input type="text" id="setupUsername" placeholder="Enter Username">
+    <input type="text" id="setupClientName" placeholder="Enter Client Name">
+    <input type="text" id="setupImage" placeholder="Profile Image URL (optional)">
+
+    <button id="createAccountBtn">Create Account</button>
+  </div>
+</div>
+
+<div class="mainContainer">
+  <section id="mainPage" class="mainPageSection">
+
+    <div class="bedCard">
+
+      <div class="bedBox empty" id="bedBox">
+
+        <div class="bedInfo">
+          <div class="nameBox">
+            <input type="text" id="bedNameInput" class="bedName">
+          </div>
+
+          <div class="bedStatus" id="bedStatus">Empty</div>
+          <div class="timestamp" id="lastUpdated">Last updated: --</div>
+        </div>
+
+        <div class="profileBox">
+          <img id="profileImage" src="https://via.placeholder.com/150x200">
+        </div>
+
+      </div>
+
+      <div class="bedActions">
+        <button data-target="settingsSection">Settings</button>
+        <button data-target="logsSection">Past Logs</button>
+        <button id="logoutBtn">Log Out</button>
+      </div>
+
+    </div>
+
+  </section>
+</div>
+
+<main>
+  <section id="settingsSection" class="hidden">
+    <button data-target="mainPage">Back</button>
+    <h2>Settings</h2>
+  </section>
+
+  <section id="logsSection" class="hidden">
+    <button data-target="mainPage">Back</button>
+    <h2>Past Logs</h2>
+    <ul id="logList"></ul>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
